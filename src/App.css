@@ -1,0 +1,104 @@
+/* App.css — component-level overrides (kept minimal; global system is in index.css) */
+
+.app-container {
+  max-width: 1400px !important;
+  width: 100%;
+  padding: var(--space-md) var(--space-lg) !important;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.card {
+  padding: var(--space-md) var(--space-lg) !important;
+}
+
+.settings-grid--horizontal {
+  grid-template-columns: repeat(4, 1fr) !important;
+  gap: var(--space-md) !important;
+}
+
+@media (max-width: 900px) {
+  .settings-grid--horizontal {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
+
+@media (max-width: 640px) {
+  .settings-grid--horizontal {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+.split-view {
+  display: flex;
+  gap: var(--space-xl);
+  flex: 1;
+  align-items: stretch;
+}
+
+.split-panel {
+  flex: 1;
+  min-width: 0;
+  margin-bottom: 0 !important;
+  display: flex;
+  flex-direction: column;
+}
+
+.split-panel .drop-zone {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.split-panel .output-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.split-panel .output-textarea-wrapper {
+  flex: 1;
+  display: flex;
+}
+
+.split-panel .dot-art-textarea {
+  flex: 1;
+}
+
+@media (max-width: 800px) {
+  .split-view {
+    flex-direction: column;
+  }
+  .split-panel {
+    margin-bottom: var(--space-xl) !important;
+  }
+}
+
+.empty-placeholder {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px dashed var(--border-subtle);
+  border-radius: var(--radius-md);
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  background: rgba(10, 10, 20, 0.4);
+}
+
+.top-panel {
+  margin-bottom: var(--space-lg) !important;
+  transition: opacity var(--transition-normal);
+}
+
+.app-footer {
+  padding: var(--space-sm) 0 !important;
+  margin-top: var(--space-lg) !important;
+}
